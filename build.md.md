@@ -5,6 +5,7 @@
 ### Dependencies
 
 #### Debian/Ubuntu
+Tested on Debian 8 "Jessie"
 
 Basics
 ```apt-get install git cmake build-essential```
@@ -22,5 +23,5 @@ apt-get install python-qt4
 ```
 
 ### Compiling
-run `./dobuild`
+run `./dobuild`  
 This will create the build directory, compile coldest and create a tarball with source and binaries.
