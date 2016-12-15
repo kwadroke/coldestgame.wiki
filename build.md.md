@@ -1,8 +1,10 @@
 # Building
 
-## Dependencies
+## Linux
 
-### Debian/Ubuntu
+### Dependencies
+
+#### Debian/Ubuntu
 
 Basics
 ```apt-get install git cmake build-essential```
@@ -18,3 +20,7 @@ Dedicated Server UI dependencies (not required for Client or builds)
 ```
 apt-get install python-qt4
 ```
+
+### Compiling
+run `./dobuild`
+This will create the build directory, compile coldest and create a tarball with source and binaries.
