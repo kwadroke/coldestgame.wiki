@@ -1,3 +1,3 @@
-Welcome to the coldestgame wiki!
+#Coldest: Absolute Zero wiki
 
 [Building From Source Code](build.md)
