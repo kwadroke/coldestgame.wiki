@@ -1,13 +1,34 @@
 * W, A, S, D = Movement
 * Left mouse = Fire Weapons
-* Right mouse = Zoom
+* Right mouse = Change View Point
 * Middle mouse = use item (for Spawn Point)
-* P = power down for repairs
+* Mouse Scroll Wheel = Select Weapon
+* P = Power toggle for repairs
 * L = Loadout screen
-* ~ = show console
 * Enter = Chat
 * Shift + Enter = Team chat
 * Tab = Show scoreboard
+* ~ = show console
 * F12 = Screenshot
 
-(Modified from [http://coldestgame.com](http://coldestgame.com/site7/content/controls) )
+## Joystick Controls
+
+Work in Progress - Not yet functioning
+
+Analog Axis 0 = Look Up & Down
+Analog Axis 1 = Look Side to Side
+Button 0 = Fire
+Button 1 = ?
+Button 2 = Weapon Select Up
+Button 3 = Weapon Select Down
+Button 4 =  ?
+Button 5 =  ?
+Button 6 =  ?
+Button 7 =  ?
+Button 8 =  ?
+Button 9 =  ?
+Button 10 = ?
+Button 11 = Power Toggle 
+
+
+
