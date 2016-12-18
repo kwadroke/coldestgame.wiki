@@ -8,7 +8,7 @@
 * Enter = Chat
 * Shift + Enter = Team chat
 * Tab = Show scoreboard
-* ~ = show console
+* ~ = Toggle console
 * F12 = Screenshot
 
 ## Joystick Controls
