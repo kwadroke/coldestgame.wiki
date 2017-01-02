@@ -9,6 +9,7 @@
 
 ### In Game
 - [ ] First Person View on start  
+- [ ] Powered Down on Start option for server  
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
 - [ ] Make more keys configurable (Power, run, etc)
 - [ ] Head Bobbing on HUD  
