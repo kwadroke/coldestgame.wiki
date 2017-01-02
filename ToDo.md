@@ -18,7 +18,7 @@
 
 - [X] Make backgrounds the same (Completed 2017-01-01)  
 - [ ] Change fonts (started 2017-01-01)   
-- [ ] create text entry boxes  
+- [X] create text entry boxes (Completed 2017-01-01)  
 
 ### In Game
 
