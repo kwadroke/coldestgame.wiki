@@ -2,22 +2,41 @@
 
 ## Code
 
+### Menu
+- [ ] Option to update instead of auto-update  
+- [ ] Re-arange Loadout Screen to seperate spawn from Battle Frame option selections
+ - [ ] Show picture/preview of Battle Frame
+
+### In Game
+- [ ] First Person View on start  
+- [ ] Fire Weapons at the same time using multiple buttons/keys  
+- [ ] Head Bobbing on HUD  
+
 ## Graphics
 
 ### Menu
-[X] Make backgrounds the same  
-[ ] Change fonts  
-[ ] create text entry boxes  
+
+- [X] Make backgrounds the same (Completed 2017-01-01)  
+- [ ] Change fonts (started 2017-01-01)   
+- [ ] create text entry boxes  
 
 ### In Game
 
+- [ ] Change Arms on model to match weapons
+- [ ] Different HUD for each Mech Type
+- [ ] Change textures on Models (Nemesis, Omega, Ultra)  
+ - [ ] Selectable Textures/Skins for models
+
 ## Sound
 
-[ ] Replace sound effects with better sounding versions (opengameart.org sounds)  
-[ ] Add additional Music and support for playlists  
+- [ ] Replace sound effects with better sounding versions (opengameart.org sounds)  
+- [ ] Voice clips for warnings & actions
+- [ ] Engine Hum  
+- [ ] Stop BGmusic on map start  
+- [ ] Add additional Music and support for playlists  
 
 ## Test
-[ ] Raspberry Pi 3 with OpenGL Drivers  
+- [ ] Raspberry Pi 3 with OpenGL Drivers  
 
 
 ## 
