@@ -4,6 +4,7 @@
 
 ### Menu
 - [ ] Option to update instead of auto-update  
+ - [ ] Display current version on mainscreen.xml
 - [ ] Re-arange Loadout Screen to seperate spawn from Battle Frame option selections
  - [ ] Show picture/preview of Battle Frame
 
