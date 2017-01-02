@@ -13,6 +13,8 @@
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
 - [ ] Make more keys configurable (Power, run, etc)
 - [ ] Head Bobbing on HUD  
+- [ ] Temperatures in Maps effect heat (random temp in a range per map)  
+ - [ ] More Maps with different weather (like Riverside Winter)
 
 ## Graphics
 
