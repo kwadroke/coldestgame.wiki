@@ -6,7 +6,8 @@
 - [ ] Option to update instead of auto-update  
  - [ ] Display current version on mainscreen.xml
 - [ ] Re-arange Loadout Screen to seperate spawn from Battle Frame option selections
- - [ ] Show picture/preview of Battle Frame
+ - [ ] Show picture/preview of Battle Frame  
+- [ ] Clan/Org Selection  
 
 ### In Game
 - [ ] First Person View on start  
@@ -29,9 +30,14 @@
 
 - [ ] Change Arms on model to match weapons
 - [ ] Different HUD for each Mech Type
+- [ ] Additional Skyboxes for Maps  
+- [ ] Graphical Damage Display (Graphics started 2017-01-03)  
+- [ ] Selectable Textures/Skins for models
+
+### Models
+
 - [ ] Change textures on Models (Nemesis, Omega, Ultra)  
- - [ ] Selectable Textures/Skins for models
-- [ ] Additional Skyboxes  
+ - [ ] "New" model for each type with unique textures
 
 ## Sound
 
