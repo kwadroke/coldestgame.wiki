@@ -31,7 +31,8 @@
 - [ ] Different HUD for each Mech Type
 - [ ] Change textures on Models (Nemesis, Omega, Ultra)  
  - [ ] Selectable Textures/Skins for models
-- [ ] Additional Skyboxes
+- [ ] Additional Skyboxes  
+
 ## Sound
 
 - [ ] Replace sound effects with better sounding versions (opengameart.org sounds)  
@@ -41,7 +42,7 @@
 - [ ] Add additional Music and support for playlists  
 
 ## Test
-- [ ] Raspberry Pi 3 with OpenGL Drivers  
+- [ ] Raspberry Pi 3 with OpenGL Drivers (Release Build - may need to lower image file sizes)  
 
 
 ## 
