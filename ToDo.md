@@ -18,6 +18,9 @@
 - [ ] Temperatures in Maps effect heat (random temp in a range per map)  
  - [ ] More Maps with different weather (like Riverside Winter)
 
+### Server
+- [ ] Ability to force 1st Person or 3rd Person view on clients  
+
 ## Graphics
 
 ### Menu
