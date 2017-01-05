@@ -5,6 +5,7 @@
 * Mouse Scroll Wheel = Select Weapon
 * P = Power toggle for repairs
 * L = Loadout screen
+* R = Toggle First Person & Third Person Views
 * Enter = Chat
 * Shift + Enter = Team chat
 * Tab = Show scoreboard
