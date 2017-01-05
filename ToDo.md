@@ -36,6 +36,7 @@
 - [ ] Additional Skyboxes for Maps  
 - [ ] Graphical Damage Display (Graphics started 2017-01-03)  
 - [ ] Selectable Textures/Skins for models
+- [ ] Weapon Zoom on FPV  
 
 ### Models
 
