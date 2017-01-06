@@ -4,7 +4,7 @@
 * P = Power toggle for repairs
 * L = Loadout screen
 * R = Toggle First Person & Third Person Views
-
+* U = Middle mouse = use item (for Spawn Point)
 
 ### Hard Coded
 * Left mouse = Fire Weapons
