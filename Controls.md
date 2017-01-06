@@ -1,15 +1,20 @@
+### Configurable
+
 * W, A, S, D = Movement
+* P = Power toggle for repairs
+* L = Loadout screen
+* R = Toggle First Person & Third Person Views
+
+
+### Hard Coded
 * Left mouse = Fire Weapons
 * Right mouse = Change View Point
 * Middle mouse = use item (for Spawn Point)
 * Mouse Scroll Wheel = Select Weapon
-* P = Power toggle for repairs
-* L = Loadout screen
-* R = Toggle First Person & Third Person Views
-* Enter = Chat
+* Enter = Chat 
 * Shift + Enter = Team chat
 * Tab = Show scoreboard
-* ~ = Toggle console
+* ~ = Toggle console 
 * F12 = Screenshot
 
 ## Joystick Controls
