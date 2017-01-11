@@ -11,3 +11,6 @@ Slower Paced Game (Majority First Person with 3rd Person Cameras).
 
 ## W2R
 Slow to medium speed 3rd Person Only Game (No first person view). Capture the Point/Zone/Area with N amount of mechs 
+
+# Maps
+- Facing Towers (Facing Worlds like map with ramps instead of Teleporters) Ramp in center of map instead of hole. 
