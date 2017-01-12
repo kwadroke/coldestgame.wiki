@@ -9,7 +9,7 @@ Slower Paced Game (Majority First Person with 3rd Person Cameras).
  - Last Man/Team standing
  - Destroy the Base
 
-## W2R
+## W.A.R. (Weaponised Assault Robots)
 Slow to medium speed 3rd Person Only Game (No first person view). Capture the Point/Zone/Area with N amount of mechs 
 
 # Maps
