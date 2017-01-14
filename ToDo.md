@@ -17,6 +17,8 @@
 - [ ] Head Bobbing on HUD  
 - [ ] Temperatures in Maps effect heat (random temp in a range per map)  
  - [ ] More Maps with different weather (like Riverside Winter)
+- [ ] Option to Disable HUD in FPV (for SimPits)
+- [ ] Option to enable manual power up
 
 ### Server
 - [ ] Ability to force 1st Person or 3rd Person view on clients  
