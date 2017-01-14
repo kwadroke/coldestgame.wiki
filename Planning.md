@@ -6,7 +6,7 @@ Fast Paced Quick Moving game in First Person View (No 3rd Person?)
 
 Jump Jets ?
 
-## Battle Frame Operations
+## Battle Frame Operations (Default Game)
 Slower Paced Game (Majority First Person with 3rd Person Cameras).
 - Last Man/Team standing  
 - Destroy the Base  
