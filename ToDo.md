@@ -8,6 +8,7 @@
 - [ ] Re-arange Loadout Screen to seperate spawn from Battle Frame option selections
  - [ ] Show picture/preview of Battle Frame  
 - [ ] Clan/Org Selection  
+- [ ] Option to hide settings screen for Kiosks/Simpits  
 
 ### In Game
 - [ ] First Person View on start  
@@ -16,9 +17,10 @@
 - [ ] Make more keys configurable (Power, run, etc)
 - [ ] Head Bobbing on HUD  
 - [ ] Temperatures in Maps effect heat (random temp in a range per map)  
- - [ ] More Maps with different weather (like Riverside Winter)
-- [ ] Option to Disable HUD in FPV (for SimPits)
-- [ ] Option to enable manual power up
+ - [ ] More Maps with different weather (like Riverside Winter)  
+- [ ] Option to Disable HUD in FPV (for SimPits)  
+- [ ] Option to enable manual power up  
+- [ ] Pre-configured Mechs in Drop Down  
 
 ### Server
 - [ ] Ability to force 1st Person or 3rd Person view on clients  
@@ -33,22 +35,22 @@
 
 ### In Game
 
-- [ ] Change Arms on model to match weapons
-- [ ] Different HUD for each Mech Type
+- [ ] Change Arms on model to match weapons  
+- [ ] Different HUD for each Mech Type  
 - [ ] Additional Skyboxes for Maps  
 - [ ] Graphical Damage Display (Graphics started 2017-01-03)  
-- [ ] Selectable Textures/Skins for models
+- [ ] Selectable Textures/Skins for models  
 - [ ] Weapon Zoom on FPV  
 
 ### Models
 
 - [ ] Change textures on Models (Nemesis, Omega, Ultra)  
- - [ ] "New" model for each type with unique textures
+ - [ ] "New" model for each type with unique textures  
 
 ## Sound
 
 - [ ] Replace sound effects with better sounding versions (opengameart.org sounds)  
-- [ ] Voice clips for warnings & actions
+- [ ] Voice clips for warnings & actions  
 - [ ] Engine Hum  
 - [ ] Stop BGmusic on map start  
 - [ ] Add additional Music and support for playlists  
