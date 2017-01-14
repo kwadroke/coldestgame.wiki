@@ -1,7 +1,7 @@
 # Converting OBJ to C:AZ
 
 Python script `convert`  
-See [old Coldest forum Post(http://www.coldestgame.com/smf/index.php?topic=60.0) for details  
+See [old Coldest forum Post](http://www.coldestgame.com/smf/index.php?topic=60.0) for details  
 
 # Possible Replacement models
 * [Skorpio Mech](http://opengameart.org/content/mech) - Rigged - Blender file - License : CC-BY-SA 3.0 GPL 3.0  
