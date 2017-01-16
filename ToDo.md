@@ -45,7 +45,7 @@
 
 ### Models
 
-- [ ] Change textures on Models (Nemesis, Omega, Ultra)  
+- [X] Change textures on Models (Nemesis, Omega, Ultra) (2017-01-16 new textures)  
  - [ ] "New" model for each type with unique textures  
 
 ## Sound
