@@ -7,6 +7,7 @@
  - [ ] Display current version on mainscreen.xml
 - [ ] Re-arange Loadout Screen to seperate spawn from Battle Frame option selections
  - [ ] Show picture/preview of Battle Frame  
+ - [ ] Show details of Mech (Health, speed, etc)
 - [ ] Clan/Org Selection  
 - [ ] Option to hide settings screen for Kiosks/Simpits  
 
@@ -14,7 +15,7 @@
 - [ ] First Person View on start  
 - [ ] Powered Down on Start option for server  
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
-- [ ] Make more keys configurable (Power, run, etc)
+- [ ] Make more keys configurable (Run, etc)
 - [ ] Head Bobbing on HUD  
 - [ ] Temperatures in Maps effect heat (random temp in a range per map)  
  - [ ] More Maps with different weather (like Riverside Winter)  
@@ -38,7 +39,7 @@
 - [ ] Change Arms on model to match weapons  
 - [ ] Different HUD for each Mech Type  
 - [ ] Additional Skyboxes for Maps  
-- [ ] Graphical Damage Display (Graphics started 2017-01-03)  
+- [X] Graphical Damage Display (Completed - existed but barely visable)   
 - [ ] Selectable Textures/Skins for models  
 - [ ] Weapon Zoom on FPV  
 
