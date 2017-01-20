@@ -1,3 +1,5 @@
+For editing maps, read more [here](edit.md)
+
 ### Configurable
 
 * W = Move Forward
