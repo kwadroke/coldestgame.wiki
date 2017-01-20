@@ -15,7 +15,7 @@
 - [ ] First Person View on start  
 - [ ] Powered Down on Start option for server  
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
-- [ ] Make more keys configurable (Run, etc)
+- [ ] Make more keys configurable (Run, etc) (WIP, run and a few others work already)
 - [ ] Head Bobbing on HUD  
 - [ ] Temperatures in Maps effect heat (random temp in a range per map)  
  - [ ] More Maps with different weather (like Riverside Winter)  
@@ -46,7 +46,7 @@
 ### Models
 
 - [X] Change textures on Models (Nemesis, Omega, Ultra) (2017-01-16 new textures)  
- - [ ] "New" model for each type with unique textures  
+ - [X] "New" model for each type with unique textures (commit 7365230)  
 
 ## Sound
 
