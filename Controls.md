@@ -1,4 +1,4 @@
-For editing maps, read more [here](edit.md)
+For editing maps, read more [here](EditingMaps)
 
 ### Configurable
 
