@@ -15,10 +15,10 @@ To edit maps run `./coldestaz mapname`
 * Ctrl-C = Copy  
 * Ctrl-P = Paste  
 * Left Shift = Move faster  
-* TAB = Edit Object Toggle
-* DELETE = Delete Object
-* F12 = Screenshot
-* ESC = Quit (does not save first)
+* TAB = Edit Object Toggle  
+* DELETE = Delete Object  
+* F12 = Screenshot  
+* ESC = Quit (does not save first)  
 
 * Mouse Up = Look Up  
 * Mouse Down = Look Down  
