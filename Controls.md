@@ -1,6 +1,9 @@
 ### Configurable
 
-* W, A, S, D = Movement  
+* W = Move Forward
+* S = Move Backward
+* A = Turn Legs Left
+* D = Turn Legs Right
 * P = Power toggle for repairs  
 * L = Loadout screen  
 * R = Toggle First Person & Third Person Views  
@@ -11,6 +14,10 @@
 * 3 = Select Right Arm Weapon (added 2017-01-20)  
 
 ### Hard Coded
+* Mouse Up = Look Down
+* Mouse Down = Look Down
+* Mouse Left = Turn torso left
+* Mouse Right = Turn torso right
 * Left mouse = Fire Weapon  
 * Right mouse = Change View Point  
 * Middle mouse = use item (for Spawn Point)  
