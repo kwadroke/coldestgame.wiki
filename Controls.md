@@ -1,4 +1,4 @@
-For editing maps, read more [here](EditingMaps)
+For editing maps, read more [here](Editing-Maps)
 
 ### Configurable
 
