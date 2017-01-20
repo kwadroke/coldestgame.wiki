@@ -14,8 +14,8 @@
 * 3 = Select Right Arm Weapon (added 2017-01-20)  
 
 ### Hard Coded
-* Mouse Up = Look Down
-* Mouse Down = Look Up
+* Mouse Up = Look Up
+* Mouse Down = Look Down
 * Mouse Left = Turn torso left
 * Mouse Right = Turn torso right
 * Left mouse = Fire Weapon  
