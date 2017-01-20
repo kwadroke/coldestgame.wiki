@@ -15,7 +15,7 @@
 
 ### Hard Coded
 * Mouse Up = Look Down
-* Mouse Down = Look Down
+* Mouse Down = Look Up
 * Mouse Left = Turn torso left
 * Mouse Right = Turn torso right
 * Left mouse = Fire Weapon  
