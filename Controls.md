@@ -32,7 +32,9 @@ For editing maps, read more [here](Editing-Maps)
 
 ## Joystick Controls  
 
-Work in Progress - Not yet functioning  
+###Work in Progress
+
+### Hard Coded  
 
 * Analog Axis 0 = Look Up & Down  
 * Analog Axis 1 = Look Side to Side  
@@ -45,7 +47,7 @@ Work in Progress - Not yet functioning
 * Button 6 =  ?  
 * Button 7 =  ?  
 * Button 8 =  ?  
-* Button 9 =  ?  
+* Button 9 =  Power Down  
 * Button 10 = ?  
 * Button 11 = Power Toggle   
 
