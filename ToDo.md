@@ -13,7 +13,7 @@
 
 ### In Game
 - [ ] First Person View on start  
-- [ ] Powered Down on Start option for server  
+- [X] Powered Down on Start option for server (default 20 seconds) (added 2017-01-22 - need to change text on hud)  
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
 - [ ] Make more keys configurable (Run, etc) (WIP, run and a few others work already)
 - [ ] Head Bobbing on HUD  
