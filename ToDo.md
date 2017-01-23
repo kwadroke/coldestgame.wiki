@@ -53,7 +53,7 @@
 - [ ] Replace sound effects with better sounding versions (opengameart.org sounds)  
 - [ ] Voice clips for warnings & actions  
 - [ ] Engine Hum  
-- [ ] Stop BGmusic on map start  
+- [X] Stop BGmusic on map start (completed 2017-01-22)  
 - [ ] Add additional Music and support for playlists  
 
 ## Test
