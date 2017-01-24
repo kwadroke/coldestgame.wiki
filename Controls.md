@@ -30,6 +30,15 @@ For editing maps, read more [here](Editing-Maps)
 * ~ = Toggle console  
 * F12 = Screenshot  
 
+### Future Keys (Not yet created)
+* ?? = Zoom  
+* ?? = Eject  
+* ?? = Turn Torso Left  
+* ?? = Turn Torso Right  
+* ?? = Turn Torso Up  
+* ?? = Turn Torso Down  
+
+
 ## Joystick Controls  
 
 ###Work in Progress
