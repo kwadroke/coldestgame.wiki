@@ -10,6 +10,8 @@ This is a living document for Devs. It will drastically change from time to time
 _ServerNetCode.cpp_ after `Packet occup(NULL, "u", sendpacketnum);`  
 _ClientNetCode.cpp_ in `void ClientNetCode::ReadOccUpdate(stringstream& get)`
 
+* Use above code section to Force 1st or 3rd person view on clients
+
 
 ### Send MOTD to clients on connect.
 
