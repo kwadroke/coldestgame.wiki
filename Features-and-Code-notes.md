@@ -14,3 +14,9 @@ _ClientNetCode.cpp_ in `void ClientNetCode::ReadOccUpdate(stringstream& get)`
 ### Send MOTD to clients on connect.
 
 ??
+
+
+## Documentation building
+
+Convert Wiki into HTML for doc viewing. 
+use _dobuild_ to checkout and convert. Maybe have a master .md file with files to build so there can be some not included.
