@@ -12,8 +12,8 @@
 - [ ] Option to hide settings screen for Kiosks/Simpits  
 
 ### In Game
-- [ ] First Person View on start  
-- [X] Powered Down on Start option for server (default 20 seconds) (added 2017-01-22 - need to change text on hud)  
+- [ ] First Person View on start (WIP needs more testing)   
+- [X] Powered Down on Start option for server (default 20 seconds) (Complete)  
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
 - [ ] Make more keys configurable (Run, etc) (WIP, run and a few others work already)
 - [ ] Head Bobbing on HUD  
