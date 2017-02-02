@@ -10,3 +10,9 @@ See [old Coldest forum Post](http://www.coldestgame.com/smf/index.php?topic=60.0
 
 
 * ["Unfinished"](http://opengameart.org/content/unfinished-mech-sketch) - License : CC-BY-SA 3.0 GPL 2.0  
+
+
+Zero-K models
+
+* https://github.com/ZeroK-RTS/Zero-K-Artwork  
+* https://github.com/ZeroK-RTS/Zero-K
