@@ -13,7 +13,7 @@
 
 ### In Game
 - [ ] First Person View on start (WIP needs more testing)   
-- [X] Powered Down on Start option for server (default 20 seconds) (Complete)  
+- [ ] Powered Down on Start option for server (default 20 seconds) (Removed - will revisit)  
 - [ ] Fire Weapons at the same time using multiple buttons/keys  
 - [ ] Make more keys configurable (Run, etc) (WIP, run and a few others work already)
 - [ ] Head Bobbing on HUD  
@@ -25,7 +25,7 @@
 
 ### Server
 - [ ] Ability to force 1st Person or 3rd Person view on clients  
-- [ ] Ability to Keep next map from loading until manually started (for tournaments, events, conventions, etc)  
+- [ ] Ability to keep next map from loading until manually started (for tournaments, events, conventions, etc)  
 
 ## Graphics
 
@@ -40,7 +40,7 @@
 - [ ] Change Arms on model to match weapons  
 - [ ] Different HUD for each Mech Type  
 - [ ] Additional Skyboxes for Maps  
-- [X] Graphical Damage Display (Completed - existed but barely visable)   
+- [X] Graphical Damage Display (Completed - existed but barely visible)   
 - [ ] Selectable Textures/Skins for models  
 - [ ] Weapon Zoom on FPV  
 
@@ -51,7 +51,7 @@
 
 ## Sound
 
-- [ ] Replace sound effects with better sounding versions (opengameart.org sounds)  
+- [ ] Replace sound effects with better sounding versions (opengameart.org sounds) (WIP)  
 - [ ] Voice clips for warnings & actions  
 - [ ] Engine Hum  
 - [X] Stop BGmusic on map start (completed 2017-01-22)  
