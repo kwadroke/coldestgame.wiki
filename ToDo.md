@@ -25,6 +25,7 @@
 
 ### Server
 - [ ] Ability to force 1st Person or 3rd Person view on clients  
+- [ ] Ability to Keep next map from loading until manually started (for tournaments, events, conventions, etc)  
 
 ## Graphics
 
