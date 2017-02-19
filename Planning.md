@@ -22,7 +22,7 @@ Slow to medium speed 3rd Person Only Game (No first person view). Capture the Po
 No Jump Jets
 
 ## Original
-Same as the original coldest. No modifications
+Same as the original Coldest. No modifications.
 
 
 **Work is underway for game modes.** Currently there is an option on game start for game modes. These so far only affect firing of weapons.
