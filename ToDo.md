@@ -5,7 +5,7 @@
 ### Menu
 - [ ] Option to update instead of auto-update  
  - [ ] Display current version on mainscreen.xml
-- [ ] Re-arange Loadout Screen to seperate spawn from Battle Frame option selections
+- [ ] Re-arange Loadout Screen to separate spawn from Battle Frame option selections
  - [ ] Show picture/preview of Battle Frame  
  - [ ] Show details of Mech (Health, speed, etc)
 - [ ] Clan/Org Selection  
@@ -51,9 +51,9 @@
 
 ## Sound
 
-- [ ] Replace sound effects with better sounding versions (opengameart.org sounds) (WIP)  
+- [X] Replace sound effects with better sounding versions (opengameart.org sounds)  
 - [ ] Voice clips for warnings & actions  
-- [ ] Engine Hum  
+- [X] Engine Hum  
 - [X] Stop BGmusic on map start (completed 2017-01-22)  
 - [ ] Add additional Music and support for playlists  
 
