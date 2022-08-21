@@ -27,6 +27,13 @@ Dedicated Server UI dependencies (not required for Client or builds)
 apt-get install python-qt4
 ```
 
+#### Fedora 36
+
+```
+dnf install git make cmake SDL_sound-devel SDL_ttf-devel SDL_gfx-devel SDL_mixer-devel SDL_image-devel SDL_net-devel boost-devel freealut-devel freeglut-devel freetype-devel libvorbis-devel stb_vorbis_devel libpng12-devel
+```
+
+
 ### Compiling
 run `./dobuild`  
 This will create the build directory, compile coldest and create a tarball with source and binaries.
