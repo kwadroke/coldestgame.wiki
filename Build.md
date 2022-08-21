@@ -30,7 +30,7 @@ apt-get install python-qt4
 #### Fedora 36
 
 ```
-dnf install git make cmake SDL_sound-devel SDL_ttf-devel SDL_gfx-devel SDL_mixer-devel SDL_image-devel SDL_net-devel boost-devel freealut-devel freeglut-devel freetype-devel libvorbis-devel libpng12-devel
+dnf install git make cmake gcc gcc-c++ SDL_sound-devel SDL_ttf-devel SDL_gfx-devel SDL_mixer-devel SDL_image-devel SDL_net-devel boost-devel freealut-devel freeglut-devel freetype-devel libvorbis-devel libpng12-devel
 ```
 
 Download Xerces-C 2.8.0
