@@ -27,7 +27,7 @@ Dedicated Server UI dependencies (not required for Client or builds)
 apt-get install python-qt4
 ```
 
-#### Fedora 36
+#### Fedora 36 - WORK IN PROGRESS
 
 ```
 dnf install git make cmake gcc gcc-c++ clib curl-devel SDL-static SDL_sound-devel SDL_ttf-devel SDL_gfx-devel SDL_mixer-devel SDL_image-devel SDL_net-devel boost-devel glew-devel freealut-devel freeglut-devel freetype-devel libvorbis-devel libpng12-devel
