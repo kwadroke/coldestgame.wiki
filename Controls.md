@@ -1,3 +1,4 @@
+Keyboard, Joystick & Mouse in game controls.  
 For editing maps, read more [here](Editing-Maps)
 
 ### Controls
