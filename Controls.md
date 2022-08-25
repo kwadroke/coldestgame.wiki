@@ -38,6 +38,7 @@ Work in Progress (Coming Soon)
 |Key |Action |
 |---|---|
 |M |Toggle Large Map |
+|O |Override Shutdown |
 
 In Planning
 
