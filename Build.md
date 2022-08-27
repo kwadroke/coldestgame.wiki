@@ -64,6 +64,7 @@ autoconf
 ./runConfigure -plinux -cgcc -xg++ -minmem -nsocket -tnative -rpthread
 make
 
+if [ ! -e $CAZROOT/build ]; then mkdir $CAZROOT/build; fi
 cd $CAZROOT/build
 cmake -DCMAKE_BUILD_TYPE=Release -DXercesC_INCLUDE_DIRS=$XERCESCROOT/src -DXercesC_LIBRARIES=$XERCESCROOT/lib/libxerces-c.so ..
 make -j2 && cp coldestaz caz* .. || echo "BUILD ERROR"
