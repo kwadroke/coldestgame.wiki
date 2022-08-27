@@ -32,16 +32,7 @@ apt-get install python-qt4
 ```
 dnf install git make cmake gcc gcc-c++ clib curl-devel SDL-static SDL_sound-devel SDL_ttf-devel SDL_gfx-devel SDL_mixer-devel SDL_image-devel SDL_net-devel boost-devel glew-devel freealut-devel freeglut-devel freetype-devel libvorbis-devel libpng12-devel
 ```
-
-Download Xerces-C 2.8.0 and setup include directory for building
-```
-wget https://archive.apache.org/dist/xerces/c/2/sources/xerces-c-src_2_8_0.tar.gz
-tar -zxvf xerces-c-src_2_8_0.tar.gz
-cd xerces-c-src_2_8_0/src/xercesc
-./configure --prefix=$(pwd)
-make install
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$(pwd)/xerces-c-src_2_8_0/src/xercesc/include/xercesc
-```
+See below for Xerces-C 2.8.0 build if needed.
 
 ### Compiling
 run `./dobuild`  
