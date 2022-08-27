@@ -60,3 +60,5 @@ cd $CAZROOT/build
 cmake -DCMAKE_BUILD_TYPE=Release -DXercesC_INCLUDE_DIRS=$XERCESCROOT/src -DXercesC_LIBRARIES=$XERCESCROOT/lib/libxerces-c.so ..
 make -j2 && cp coldestaz caz* .. || echo "BUILD ERROR"
 ```
+
+For more information see the [Apache Xerces-C build page](https://xml.apache.org/xerces-c-new/build-winunix.html#UNIX)
