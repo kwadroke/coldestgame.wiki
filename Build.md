@@ -46,3 +46,25 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$(pwd)/xerces-c-src_2_8_0/src/xercesc/in
 ### Compiling
 run `./dobuild`  
 This will create the build directory, compile coldest and create a tarball with source and binaries.
+
+---
+
+## Xerces-C 2.8
+
+Currently CAZ requires an older version of Xerces-C. Here is how to build it on Linux if it is not in your distro's package manager. Tested on Fedora 36.
+
+```
+cd coldestgame
+export CAZROOT=$(pwd)
+wget https://archive.apache.org/dist/xerces/c/2/sources/xerces-c-src_2_8_0.tar.gz
+tar -zxvf xerces-c-src_2_8_0.tar.gz
+export XERCESCROOT=$(pwd)/xerces-c-src_2_8_0
+cd $XERCESCROOT/src/xercesc
+autoconf
+./runConfigure -plinux -cgcc -xg++ -minmem -nsocket -tnative -rpthread
+make
+
+cd $CAZROOT/build
+cmake -DCMAKE_BUILD_TYPE=Release -DXercesC_INCLUDE_DIRS=$XERCESCROOT/src -DXercesC_LIBRARIES=$XERCESCROOT/lib/libxerces-c.so ..
+make -j2 && cp coldestaz caz* .. || echo "BUILD ERROR"
+```
